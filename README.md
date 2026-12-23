@@ -5,8 +5,6 @@
   <img src="https://img.shields.io/badge/TypeScript-5.5-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fase_5-em_andamento-f59e0b?style=flat" />
-  <img src="https://img.shields.io/badge/Justos-staging-22c55e?style=flat" />
   <img src="https://img.shields.io/badge/cobertura-%E2%89%A585%25-22c55e?style=flat" />
 </p>
 
